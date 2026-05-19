@@ -1,0 +1,83 @@
+{
+  "whales": [
+    {
+      "address": "0x6af75d4e4aaf700450efbac3708cce1665810ff1",
+      "name": "gopfan",
+      "added": "2026-03-12 22:25:54.184237"
+    },
+    {
+      "address": "0xd91cfb1e3e06ea3bf804b8e63701bf0ea5127ea2",
+      "name": "Whale-1",
+      "added": "2026-03-12 22:25:54.184242"
+    },
+    {
+      "address": "0x1b7baa734a0d91d5a3abba0d3481c81e5e2ed4c0",
+      "name": "Whale-2",
+      "added": "2026-03-12 22:25:54.184244"
+    },
+    {
+      "address": "0x8f9b4c4b2e0a1a53b2bd54c83db8bd7ede6abf34",
+      "name": "Whale-3",
+      "added": "2026-03-12 22:25:54.184245"
+    },
+    {
+      "address": "0xf84f4da26f3e5e7a8f8e2ceab7f58bb9b91e6e3c",
+      "name": "Whale-4",
+      "added": "2026-03-12 22:25:54.184247"
+    }
+  ],
+  "last_updated": "2026-03-12 22:04:25.500003",
+  "notes": "Add whale addresses you want to track here",
+  "wallets": {
+    "0x9d84ce0306f8551e02efef1680475fc0f1dc1344": {
+      "address": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+      "name": "Seed-0x9d84",
+      "source": "seed",
+      "discovered": "2026-03-12 22:36:52.189487",
+      "score": 10,
+      "trades_tracked": 0,
+      "wins": 0,
+      "losses": 0,
+      "total_volume": 0,
+      "active": true
+    },
+    "0xee613b3fc183ee44f9da9c05f53e2da107e3debf": {
+      "address": "0xee613b3fc183ee44f9da9c05f53e2da107e3debf",
+      "name": "Seed-0xee61",
+      "source": "seed",
+      "discovered": "2026-03-12 22:36:52.189493",
+      "score": 10,
+      "trades_tracked": 0,
+      "wins": 0,
+      "losses": 0,
+      "total_volume": 0,
+      "active": true
+    },
+    "0xd218e474776403a330142299f7796e8ba32eb5c9": {
+      "address": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+      "name": "Seed-0xd218",
+      "source": "seed",
+      "discovered": "2026-03-12 22:36:52.189495",
+      "score": 10,
+      "trades_tracked": 3,
+      "wins": 0,
+      "losses": 0,
+      "total_volume": 875.0,
+      "active": true
+    },
+    "0x6af75d4e4aaf700450efbac3708cce1665810ff1": {
+      "address": "0x6af75d4e4aaf700450efbac3708cce1665810ff1",
+      "name": "Seed-0x6af7",
+      "source": "seed",
+      "discovered": "2026-03-12 22:36:52.189497",
+      "score": 10,
+      "trades_tracked": 0,
+      "wins": 0,
+      "losses": 0,
+      "total_volume": 0,
+      "active": true
+    }
+  },
+  "last_discovery": "2026-03-12 22:37:17.249720",
+  "total_tracked": 4
+}

@@ -1,0 +1,25 @@
+# Environment & secrets
+config/.env
+*.env
+.env*
+
+# Python virtual environment
+venv/
+
+# Logs
+logs/
+
+# Cache
+cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Editor
+.vscode/
+.idea/
+*.swp

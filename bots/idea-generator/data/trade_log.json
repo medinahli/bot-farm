@@ -1,0 +1,40 @@
+{
+  "trades": [
+    {
+      "wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+      "name": "Seed-0xd218",
+      "side": "BUY",
+      "outcome": "South Carolina State Bulldogs",
+      "title": "South Carolina State Bulldogs vs. Norfolk State Spartans",
+      "price": 0.34,
+      "value": 170.0,
+      "timestamp": "2026-03-12 22:37:22.887696",
+      "resolved": false,
+      "won": null
+    },
+    {
+      "wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+      "name": "Seed-0xd218",
+      "side": "BUY",
+      "outcome": "Northwestern Wildcats",
+      "title": "Northwestern Wildcats vs. Purdue Boilermakers",
+      "price": 0.07,
+      "value": 441.0,
+      "timestamp": "2026-03-12 22:47:38.252462",
+      "resolved": false,
+      "won": null
+    },
+    {
+      "wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+      "name": "Seed-0xd218",
+      "side": "BUY",
+      "outcome": "Duquesne Dukes",
+      "title": "Rhode Island Rams vs. Duquesne Dukes",
+      "price": 0.88,
+      "value": 264.0,
+      "timestamp": "2026-03-12 22:52:46.075444",
+      "resolved": false,
+      "won": null
+    }
+  ]
+}
